@@ -678,6 +678,8 @@ https://hackerone.com/reports/341876
 
 [https://book.hacktricks.wiki/en/pentesting-web/ssrf-server-side-request-forgery/cloud-ssrf.html](https://book.hacktricks.wiki/en/pentesting-web/ssrf-server-side-request-forgery/cloud-ssrf.html)
 
+[SSRF Pentest: Vulnerabilities, Attacks, Exploits, AWS Metadata](https://en.hackita.it/articoli/ssrf/) — Practical reference covering full and blind SSRF, internal service discovery, cloud metadata exposure, URL-filter bypasses, and mitigation techniques.
+
 [https://www.evolvesecurity.com/blog-posts/how-to-prevent-server-side-request-forgery#preventing-ssrf-attacks](https://www.evolvesecurity.com/blog-posts/how-to-prevent-server-side-request-forgery#preventing-ssrf-attacks)
 
 [https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_(SSRF)/](https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/)
